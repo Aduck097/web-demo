@@ -1,0 +1,16 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #0f2418;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.momoney-page {
+  min-height: 100vh;
+}
